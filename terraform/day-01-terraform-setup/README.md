@@ -220,7 +220,7 @@ practice.
 Run these commands from the repository's Day 1 folder:
 
 ```bash
-cd /home/lpandit/devops-labs/terraform-aws-30-days/day-01-terraform-setup
+cd /home/lpandit/devops-labs/terraform/day-01-terraform-setup
 ```
 
 ### `main.tf`
@@ -490,7 +490,7 @@ are excluded from Git by `.gitignore`.
 From the repository root:
 
 ```bash
-cd /home/lpandit/devops-labs/terraform-aws-30-days
+cd /home/lpandit/devops-labs/terraform
 git status
 git add day-01-terraform-setup/
 git commit -m "day-01: configure Terraform and verify AWS access"

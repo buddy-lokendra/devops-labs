@@ -229,7 +229,7 @@ Keep .terraform.lock.hcl in Git. Do not run terraform init -upgrade for this lab
 ## Step 1: Go to the Lab Directory
 
 ~~~bash
-cd /home/lpandit/devops-labs/terraform-aws-30-days/day-02-s3-bucket
+cd /home/lpandit/devops-labs/terraform/day-02-s3-bucket
 ~~~
 
 Check the AWS identity again if needed:
@@ -436,7 +436,7 @@ State may contain sensitive infrastructure details. Keep it out of Git and use a
 From the repository root:
 
 ~~~bash
-cd /home/lpandit/devops-labs/terraform-aws-30-days
+cd /home/lpandit/devops-labs/terraform
 git status
 git add day-02-s3-bucket/
 git commit -m "day-02: create secure S3 bucket with Terraform"
