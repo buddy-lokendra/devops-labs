@@ -223,7 +223,7 @@ Keep .terraform.lock.hcl in Git. Do not run terraform init -upgrade for this lab
 ## Step 1: Go to the Lab Directory
 
 ~~~bash
-cd /home/lpandit/devops-labs/terraform-aws-30-days/day-03-terraform-state
+cd /home/lpandit/devops-labs/terraform/day-03-terraform-state
 ~~~
 
 Check the current AWS identity:
@@ -473,7 +473,7 @@ No. State can contain sensitive information. Exclude state and state backups fro
 From the repository root:
 
 ~~~bash
-cd /home/lpandit/devops-labs/terraform-aws-30-days
+cd /home/lpandit/devops-labs/terraform
 git status
 git add day-03-terraform-state/
 git commit -m "day-03: practice Terraform state management"

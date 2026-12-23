@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # Linux Day 2: Files and Logs
 
 ## Aaj kya seekha?
@@ -42,4 +41,3 @@ ERROR wali line dhoondhna:
 
 - `less app.log` - file ko page-by-page padhna; band karne ke liye `q` dabao.
 - `find . -name "*.log"` - current folder aur uske andar `.log` files dhoondhna.
-EOF

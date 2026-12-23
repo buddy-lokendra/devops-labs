@@ -40,7 +40,7 @@ python3 auto_monitor.py
 Run the monitoring script every 5 minutes:
 
 ```cron
-*/5 * * * * /usr/bin/python3 /home*lok*ndra/python-devops/day-05/auto_mon*tor.py
+*/5 * * * * /usr/bin/python3 /home*lok*ndra/python/day-05/auto_mon*tor.py
 ```
 
 Update*the Python executable*and script paths
